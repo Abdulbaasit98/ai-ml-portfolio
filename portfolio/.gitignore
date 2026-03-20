@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+data/
+*.csv
+*.zip
+*.h5
+*.pth
+*.pt
+saved_models/
+.DS_Store
+*.egg-info/
+.ipynb_checkpoints/
