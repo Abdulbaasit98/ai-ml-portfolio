@@ -50,5 +50,5 @@
 ---
 
 ## 📬 Contact
-- 📧 Email: your-email@gmail.com
-- 💼 LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+- 📧 Email: abduganiev.abdulbosit1998@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/abdulvosit-abduganiev-619764203/
